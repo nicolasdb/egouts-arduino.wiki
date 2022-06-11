@@ -26,6 +26,9 @@ Dimensionnement du power supply en 5V.
 
 ![image](https://user-images.githubusercontent.com/12049360/58080708-f9b10080-7bb3-11e9-8fd8-ab7a3a22b0bf.png)
 
+### Alimentation des relais? 
+
+![image](https://user-images.githubusercontent.com/12049360/60729130-43766000-9f42-11e9-9209-89019648378e.png)
 
 
 
@@ -46,6 +49,10 @@ Heschen Laiton électrique Électrovanne 1/4 PT DC 12 V Direct Action de l'eau A
 > 12V -> 3 A  
 > _https://shop.mchobby.be/fr/autres-senseurs/1365-electrovanne-laiton-12v-12-3232100013650.html_
 
+### Alimentation de la simulation d'orage
+![arduino Board - LEDs orage](https://user-images.githubusercontent.com/12049360/58259000-f82e3680-7d73-11e9-93a4-3399294f9c4c.jpg)
+
+
 
 ## warnings
 ### valves
@@ -56,3 +63,8 @@ Il est conseillé d'ajouter une diode.
 ### common ground
 > Make sure that the power supply, Arduino, MOSFET, DFplayer and audio connection share the same common ground. Also make sure the 12V is connected to the right pin (Vin) on the Nano.  
 > Make sure you have the polarization of 12V and ground of the power supply and the LEDs right.
+
+### low water level
+un simple circuit led + flotteur switch permet de signaler le besoin d'ajout d'eau.
+
+![arduino Board - Pompe eau](https://user-images.githubusercontent.com/12049360/173177598-aacdb1d2-557b-429d-9e0b-e23eb90ce25b.jpg) 
